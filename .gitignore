@@ -1,0 +1,7 @@
+config.h
+patches
+*.orig
+*.rej
+st
+st.o
+x.o
